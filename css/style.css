@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+head {
+
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url(/img/pexels-introspectivedsgn-13010637.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    /* joga logo pra esquerda e nav pra direita */
+    align-items: center;
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.logo {
+    color: white;
+    font-size: 1.2rem;
+    gap: 4rem;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-left: 20px;
+
+}
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+}
+
+.navegacao a:hover {
+    text-decoration: underline;
+    text-decoration-color: rgb(235, 235, 235);
+
+}
+
+.log-reg {
+    display: flex;
+    gap: 20px;
+}
+
+
+.log-reg button {
+    color: white;
+    text-decoration: none;
+    background: none;
+    border: white solid 1px;
+    border-radius: 2px;
+    width: 80px;
+    height: 40px;
+}
+
+.log-reg button:hover {
+    text-decoration: underline;
+    text-decoration-color: rgb(235, 235, 235);
+}
+
+.log-reg a {
+    color: rgb(255, 255, 255);
+    border: none;
+    text-decoration: none;
+}
